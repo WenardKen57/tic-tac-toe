@@ -1,14 +1,6 @@
 import { useState } from "react";
 
-export default function Square() {
-  const [value, setValue] = useState("");
-
-  function handleClick() {
-    if (!value) {
-      setValue("X");
-    }
-  }
-
+export default function Square({ value, handleClick }) {
   return (
     <button className="square" onClick={handleClick}>
       {value}
