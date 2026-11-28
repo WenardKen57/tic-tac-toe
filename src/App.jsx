@@ -1,12 +1,12 @@
 import { useState } from "react";
+import Square from "./Square";
 
 function App() {
   const [count, setCount] = useState(0);
 
   return (
     <>
-      <h1>{count}</h1>
-      <button>Help</button>
+      <Square></Square>
     </>
   );
 }
